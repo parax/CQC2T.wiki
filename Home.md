@@ -1,5 +1,5 @@
 # Samples List
 
 
-{[ wikitable
-|} 
+* Sample 1
+* Sample 2
